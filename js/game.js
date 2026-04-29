@@ -1809,6 +1809,7 @@ class GameOverScene extends Phaser.Scene {
   constructor(){ super('GameOver'); }
 
   init(data){
+    this._transitioning = false;
     this.won = data.won;
     this.stars = data.stars;
     this.finalScore = data.score;
